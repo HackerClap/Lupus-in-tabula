@@ -1,0 +1,16 @@
+{
+  "name": "Lupus in Tabula — Master App",
+  "short_name": "Lupus Master",
+  "description": "Gestione completa di Lupus in Tabula dal punto di vista del Master, con distribuzione ruoli Passa la Carta e Multi-Dispositivo.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0f19",
+  "theme_color": "#0b0f19",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

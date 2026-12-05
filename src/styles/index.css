@@ -1,0 +1,101 @@
+/* ======================================================
+   BOARDGAME PLAYING CARD (Stile Gioco da Tavolo)
+   ====================================================== */
+.boardgame-card {
+  width: 100%;
+  min-height: 260px;
+  padding: 10px;
+  border-radius: 20px;
+  border: 2px solid var(--card-accent, var(--border-strong));
+  background: var(--bg-elevated);
+  color: var(--text);
+  cursor: pointer;
+  text-align: left;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.14);
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+}
+
+.boardgame-card:active {
+  transform: scale(0.99);
+}
+
+.boardgame-card.is-facedown {
+  background: repeating-linear-gradient(
+      45deg,
+      color-mix(in srgb, var(--accent) 5%, transparent),
+      color-mix(in srgb, var(--accent) 5%, transparent) 10px,
+      transparent 10px,
+      transparent 20px
+    ),
+    var(--bg-inset);
+  border-color: var(--border-strong);
+}
+
+.boardgame-card-frame {
+  width: 100%;
+  min-height: 236px;
+  padding: 16px;
+  border-radius: 13px;
+  border: 1.5px solid color-mix(in srgb, var(--card-accent, var(--border-strong)) 55%, transparent);
+  background: color-mix(in srgb, var(--bg-elevated) 94%, var(--bg-inset));
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-crest-seal {
+  width: 60px;
+  height: 60px;
+  border-radius: 999px;
+  border: 2px solid var(--accent);
+  background: color-mix(in srgb, var(--accent) 12%, var(--bg-elevated));
+  color: var(--accent);
+  display: grid;
+  place-items: center;
+}
+
+.card-faction-tag {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.card-corner-badge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.boardgame-card-title {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  text-align: center;
+}
+
+.boardgame-card-divider {
+  height: 1px;
+  width: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    color-mix(in srgb, var(--card-accent, var(--border-strong)) 60%, transparent),
+    transparent
+  );
+  margin: 4px 0;
+}
+
+.boardgame-card-text {
+  font-size: 0.9rem;
+  line-height: 1.48;
+  color: var(--text);
+  text-align: center;
+}
